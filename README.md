@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-progress.webp?v=3" /></a>
+<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-progress.webp?v=4" /></a>
 </p>
 
 ## This is a fork from [filaprogress](https://github.com/ibrahimBougaoua/filaprogress), fully maintained and up to date.
